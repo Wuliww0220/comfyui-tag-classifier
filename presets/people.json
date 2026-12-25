@@ -1,0 +1,15 @@
+{
+ "title": "人物 people",
+ "presets": [
+  {
+   "name": "1girl",
+   "note": "",
+   "tag": "1girl"
+  },
+  {
+   "name": "1boy",
+   "note": "",
+   "tag": "1boy"
+  }
+ ]
+}

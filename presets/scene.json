@@ -1,0 +1,15 @@
+{
+ "title": "场景 Scene",
+ "presets": [
+  {
+   "name": "city",
+   "note": "",
+   "tag": "city"
+  },
+  {
+   "name": "garden",
+   "note": "",
+   "tag": "garden"
+  }
+ ]
+}

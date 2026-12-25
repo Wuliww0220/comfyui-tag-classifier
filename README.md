@@ -40,7 +40,7 @@ comfyui-tag-classifier/
 1. 把本仓库放进 ComfyUI 的 `custom_nodes/` 目录：
    ```bash
    cd ComfyUI/custom_nodes
-   git clone https://github.com/liuyanfu10086-hue/comfyui-tag-classifier.git
+   git clone https://github.com/Wuliww0220/comfyui-tag-classifier.git
    ```
    也可以直接下载仓库 ZIP，解压后确保文件夹名为 `comfyui-tag-classifier`。
 2. 重启 ComfyUI。
@@ -51,7 +51,7 @@ comfyui-tag-classifier/
 1. Put this repository into ComfyUI's `custom_nodes/` folder:
    ```bash
    cd ComfyUI/custom_nodes
-   git clone https://github.com/liuyanfu10086-hue/comfyui-tag-classifier.git
+   git clone https://github.com/Wuliww0220/comfyui-tag-classifier.git
    ```
    Or download the repository ZIP, extract it and keep the folder named `comfyui-tag-classifier`.
 2. Restart ComfyUI.
